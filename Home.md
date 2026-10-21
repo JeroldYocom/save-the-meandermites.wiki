@@ -3,7 +3,11 @@
 A one-finger Android game about steering tiny, doomed, adorable creatures away from a flame. Permadeath Colony. Design principle: **slow the hands, keep the stakes.**
 
 ## Where we are
-**Phase: setup complete, pre-Phase 0.** Unity project, deterministic Sim layer and CI are in place (2026-10-21). Next: close four blocking design gaps, then build the Phase 0 prototype (barrier, flame pull, The Catch) to find out whether pulling a Mite free at the last second feels good.
+**Phase 0: prototype built, waiting on its first playtest (2026-10-21).** The deterministic simulation core (barrier, flame pull, The Catch, Spawn Portals, Breathe, win and loss) and a playable placeholder prototype are built and verified by machine: 43 simulation tests, 11 Unity tests, clean CI, and a fresh clone that imports and passes. Nobody has played it yet. The question this phase exists to answer is whether pulling a Mite free at the last second feels good; nothing further gets built until that is answered.
+
+**Not built yet:** enemies, panic, Super Barrier, Flame Pulse, terrain, abilities, scoring, Android builds.
+
+Full status, repo map and resume steps: `docs/HANDOFF.md` in the repo.
 
 ## Map
 | I want to... | Go to |
