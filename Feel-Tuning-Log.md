@@ -24,4 +24,12 @@ From GDD v3.1 section 4.2, not yet playtested. The GDD is authoritative if this 
 | Breathe time scale | 0.25 |
 
 ## Log
-No changes yet. Phase 0 has not started.
+**2026-10-22, first playtest.** The rescue moment worked (urgency, last-second pull feels good) but one barrier could not keep up: Mites were too fast, the barrier lasted too long and its cooldown was too long, the 2 s struggle was a little long, and Breathe already felt long.
+
+- Mite base speed: 1.4 -> 0.9 - too fast to place more than 2-3 barriers (player, TC-023.6)
+- Barrier duration: 3.0 s -> 2.0 s - lasts too long (player, TC-023.5)
+- Barrier cooldown: 1.0 s -> 0.5 s - takes too long (player, TC-023.5)
+- Catch duration: 2.0 s -> 1.5 s - "could narrow the window a little" (player, TC-023.1/.4)
+- Breathe active: 25 steps (2 real s) -> 15 steps (1.2 real s) - "feels like a long time" (player, TC-018.5)
+
+Not changed: Breathe stays measured in real seconds (not lengthened to 100 steps). Needs a re-test.
