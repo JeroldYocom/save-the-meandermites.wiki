@@ -33,3 +33,5 @@ From GDD v3.1 section 4.2, not yet playtested. The GDD is authoritative if this 
 - Breathe active: 25 steps (2 real s) -> 15 steps (1.2 real s) - "feels like a long time" (player, TC-018.5)
 
 Not changed: Breathe stays measured in real seconds (not lengthened to 100 steps). Needs a re-test.
+
+**2026-10-22, portals.** New constant `PortalFadeInSteps` = 50 (1.0 s): a Spawn Portal fades in, then releases its Mites in one burst. Requested by the player (TC-011.1). Four placeholder looks (Ring, Swirl, Rift, Bloom), view only; `P` cycles them.
