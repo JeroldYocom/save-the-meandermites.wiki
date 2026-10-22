@@ -35,3 +35,5 @@ From GDD v3.1 section 4.2, not yet playtested. The GDD is authoritative if this 
 Not changed: Breathe stays measured in real seconds (not lengthened to 100 steps). Needs a re-test.
 
 **2026-10-22, portals.** New constant `PortalFadeInSteps` = 50 (1.0 s): a Spawn Portal fades in, then releases its Mites in one burst. Requested by the player (TC-011.1). Four placeholder looks (Ring, Swirl, Rift, Bloom), view only; `P` cycles them.
+
+**2026-10-22, later.** Portals release Mites one at a time: new constant `PortalSpawnIntervalSteps` = 12 (0.24 s, the nearest whole steps to the requested 0.25 s). Mite base speed 0.9 -> 1.1 - "a little faster" (player, after the portals were added).
