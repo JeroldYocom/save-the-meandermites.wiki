@@ -3,7 +3,7 @@
 A one-finger Android game about steering tiny, doomed, adorable creatures away from a flame. Permadeath Colony. Design principle: **slow the hands, keep the stakes.**
 
 ## Where we are
-**Phase 0: prototype built, waiting on its first playtest (2026-10-21).** The deterministic simulation core (barrier, flame pull, The Catch, Spawn Portals, Breathe, win and loss) and a playable placeholder prototype are built and verified by machine: 43 simulation tests, 11 Unity tests, clean CI, and a fresh clone that imports and passes. Nobody has played it yet. The question this phase exists to answer is whether pulling a Mite free at the last second feels good; nothing further gets built until that is answered.
+**Phase 0: first playtest done, pacing retuned, portals added (2026-10-22); waiting on a replay.** The deterministic simulation core (barrier, flame pull, The Catch, Spawn Portals, Breathe, win and loss) and a playable placeholder prototype are built and verified by machine: 43 simulation tests, 11 Unity tests, clean CI, and a fresh clone that imports and passes. The first playtest said the rescue moment works but one barrier could not keep up, so speed, barrier timings and the Catch were retuned (see the Feel Tuning Log) and Spawn Portals now fade in and release Mites one at a time. The new timings have not been judged yet. The question this phase exists to answer is whether pulling a Mite free at the last second feels good; nothing further gets built until that is answered.
 
 **Not built yet:** enemies, panic, Super Barrier, Flame Pulse, terrain, abilities, scoring, Android builds.
 
